@@ -1,0 +1,12 @@
+{
+    "name": "",
+    "email": "",
+    "phone": "",
+    "maritalStatus": "",
+    "address": {
+        "country": "",
+        "city": "",
+        "state": "",
+        "zipCode": ""
+    }
+}
